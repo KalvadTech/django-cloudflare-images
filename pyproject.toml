@@ -43,8 +43,8 @@ Contributing = "https://github.com/KalvadTech/django-cloudflare-images/blob/main
 dev = [
     "build==1.6.1",
     "ruff==0.17.6",
-    "tox==4.67.15",
-    "ty==0.0.108",
+    "tox==4.67.17",
+    "ty==0.0.114",
 ]
 
 [tool.setuptools.packages.find]
